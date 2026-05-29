@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KD MEU CEP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!-- importa biblioteca JQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> 
+<script src="scripts.js"></script>
+<body class="d-flex justify-content-center align-items-center vh-100">
+
+    <div class="text-center">
+        <section>
+            <h1>Faça uma busca de CEP</h1>
+            <p>Eu sou um site que permite buscar o endereço correspondente ao CEP que você digitar. Experimente!</p>
+        </section>
+        <section class="conteudo">
+            <div class="input-group mb  -3">
+                <button class="btn btn-outline-secondary" type="button" id="submeter">Pesquisar</button>
+                <input type="text" class="form-control" placeholder="Pode testar! Digite qualquer CEP." aria-label="Example text with button addon" aria-describedby="button-addon1" id="cep">
+            </div>
+        </section>
+        <section>
+            <div id="resultado">
+
+            </div>
+        </section>
+    </div>
+</body>
+</html>
